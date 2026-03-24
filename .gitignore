@@ -1,0 +1,11 @@
+# Ignore python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore model and feature dumps (very large files)
+models/
+model_features/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
